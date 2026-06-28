@@ -1,0 +1,20 @@
+# 编译输出
+build/
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# IDE
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
